@@ -1,0 +1,106 @@
+body {
+    background: linear-gradient(180deg, #eef4fb 0%, #ffffff 100%);
+    color: #2d3b4e;
+}
+
+main {
+    min-height: calc(100vh - 95px);
+}
+
+.hero {
+    padding: 3rem 2rem;
+    border-radius: 1.25rem;
+    background: radial-gradient(circle at top left, rgba(54, 84, 163, 0.15), transparent 35%), linear-gradient(180deg, #2c3a77 0%, #3454a1 100%);
+    color: #ffffff;
+    box-shadow: 0 24px 60px rgba(45, 59, 78, 0.12);
+}
+
+.hero .lead {
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.feature-card,
+.product-card,
+.review-card,
+.form-card {
+    border: none;
+    border-radius: 1rem;
+    transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.feature-card:hover,
+.product-card:hover,
+.review-card:hover,
+.form-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(45, 59, 78, 0.12);
+}
+
+.feature-card {
+    background: #ffffff;
+}
+
+.product-card {
+    background: #ffffff;
+}
+
+.review-card {
+    background: #ffffff;
+    border: 1px solid rgba(45, 59, 78, 0.08);
+}
+
+.review-card .badge,
+.stats-badge {
+    font-size: 0.95rem;
+}
+
+.form-card {
+    background: #ffffff;
+    border: 1px solid rgba(45, 59, 78, 0.08);
+}
+
+.btn-primary,
+.btn-success {
+    border-radius: 0.75rem;
+}
+
+.btn-outline-primary {
+    border-radius: 0.75rem;
+}
+
+.badge.bg-primary {
+    background: #3f6ec5;
+}
+
+.card-title {
+    margin-bottom: 0.75rem;
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+.form-control,
+.form-select {
+    border-radius: 0.85rem;
+}
+
+.alert {
+    border-radius: 0.85rem;
+}
+
+.navbar-brand {
+    letter-spacing: 0.03em;
+}
+
+.product-meta {
+    gap: 1rem;
+}
+
+.star-rating {
+    color: #ffbf00;
+}
+
+.text-muted {
+    color: #66768a !important;
+}
